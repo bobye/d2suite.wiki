@@ -4,4 +4,8 @@
 
 ### Computer Vision
 
+Rubner, Yossi, Carlo Tomasi, and Leonidas J. Guibas. "The earth mover's distance as a metric for image retrieval." International journal of computer vision 40.2 (2000): 99-121. [pdf](http://link.springer.com/article/10.1023/A:1026543900054)
+
 ### Natural Language Processing
+
+Matt J. Kusner, Yu Sun, Nicholas I. Kolkin , Kilian Q. Weinberger. "From Word Embeddings to Document Distances" International Conference on Machine Learning (ICML), 2015 Lille, France. [pdf](http://www.cs.cornell.edu/~kilian/papers/wmd_metric.pdf)
