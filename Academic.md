@@ -12,6 +12,10 @@ Villani, Cédric. Optimal transport: old and new. Vol. 338. Springer Science & B
 
 ### Fast Computation and Nearest Neighbor Search
 
+**Combinatorial Method**
+
+**Numerical Method**
+
 Cuturi, Marco. "Sinkhorn distances: Lightspeed computation of optimal transport." Advances in Neural Information Processing Systems. 2013. [pdf](http://papers.nips.cc/paper/4927-sinkhorn-distances-lightspeed-computation-of-optimal-transport)
 
 Pele, Ofir, and Michael Werman. "Fast and robust earth mover's distances." Computer vision, 2009 IEEE 12th international conference on. IEEE, 2009.
