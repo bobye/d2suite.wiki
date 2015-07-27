@@ -26,6 +26,12 @@ Ling, Haibin, and Kazunori Okada. "An efficient earth mover's distance algorithm
 
 ### Wasserstein Barycenter and Clustering
 
+Cuturi, Marco, and Arnaud Doucet. "Fast Computation of Wasserstein Barycenters." Proceedings of the 31st International Conference on Machine Learning (ICML-14). 2014. [pdf](http://jmlr.org/proceedings/papers/v32/cuturi14.pdf)
+
+Agueh, Martial, and Guillaume Carlier. "Barycenters in the Wasserstein space." SIAM Journal on Mathematical Analysis 43.2 (2011): 904-924. [pdf](http://epubs.siam.org/doi/abs/10.1137/100805741)
+
+
+
 ### Others
 
 Frogner, Charlie, et al. "Learning with a Wasserstein Loss." arXiv preprint arXiv:1506.05439 (2015). [pdf](http://arxiv.org/abs/1506.05439)
@@ -42,3 +48,7 @@ Rubner, Yossi, Carlo Tomasi, and Leonidas J. Guibas. "The earth mover's distance
 Matt J. Kusner, Yu Sun, Nicholas I. Kolkin , Kilian Q. Weinberger. "From Word Embeddings to Document Distances" International Conference on Machine Learning (ICML), 2015 Lille, France. [pdf](http://www.cs.cornell.edu/~kilian/papers/wmd_metric.pdf)
 
 Wan, Xiaojun. "A novel document similarity measure based on earth mover’s distance." Information Sciences 177.18 (2007): 3718-3730. [pdf](http://www.sciencedirect.com/science/article/pii/S0020025507001363)
+
+### Computer Graphics and Imaging Science
+
+Rabin, Julien, et al. "Wasserstein barycenter and its application to texture mixing." Scale Space and Variational Methods in Computer Vision. Springer Berlin Heidelberg, 2012. 435-446. [pdf](http://link.springer.com/chapter/10.1007/978-3-642-24785-9_37)
