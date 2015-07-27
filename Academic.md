@@ -47,6 +47,8 @@ Cuturi, Marco, and David Avis. "Ground metric learning." The Journal of Machine 
 
 *Due to the large body of literature on the application of Earth Mover's Distance, we are not able to cover all of them*
 
+Li, Jia, and James Z. Wang. "Real-time computerized annotation of pictures." Pattern Analysis and Machine Intelligence, IEEE Transactions on 30.6 (2008): 985-1002. [pdf](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4420087)
+
 Rubner, Yossi, Carlo Tomasi, and Leonidas J. Guibas. "The earth mover's distance as a metric for image retrieval." International journal of computer vision 40.2 (2000): 99-121. [pdf](http://link.springer.com/article/10.1023/A:1026543900054)
 
 ### Natural Language Processing
