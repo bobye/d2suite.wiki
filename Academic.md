@@ -38,6 +38,8 @@ Agueh, Martial, and Guillaume Carlier. "Barycenters in the Wasserstein space." S
 
 Frogner, Charlie, et al. "Learning with a Wasserstein Loss." arXiv preprint arXiv:1506.05439 (2015). [pdf](http://arxiv.org/abs/1506.05439)
 
+Cuturi, Marco, and David Avis. "Ground metric learning." The Journal of Machine Learning Research 15.1 (2014): 533-564. [pdf](http://dl.acm.org/citation.cfm?id=2627452)
+
 ## Applications 
 
 
