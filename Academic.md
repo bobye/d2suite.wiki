@@ -48,7 +48,7 @@ Agueh, Martial, and Guillaume Carlier. "Barycenters in the Wasserstein space." S
 
 Li, Jia, and James Z. Wang. "Real-time computerized annotation of pictures." Pattern Analysis and Machine Intelligence, IEEE Transactions on 30.6 (2008): 985-1002. [pdf](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4420087)
 
-Grauman, Kristen, and Trevor Darrell. "Fast contour matching using approximate earth mover's distance." Computer Vision and Pattern Recognition, 2004. CVPR 2004. Proceedings of the 2004 IEEE Computer Society Conference on. Vol. 1. IEEE, 2004.
+Grauman, Kristen, and Trevor Darrell. "Fast contour matching using approximate earth mover's distance." Computer Vision and Pattern Recognition, 2004. CVPR 2004. Proceedings of the 2004 IEEE Computer Society Conference on. Vol. 1. IEEE, 2004. [pdf](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1315035)
 
 Rubner, Yossi, Carlo Tomasi, and Leonidas J. Guibas. "The earth mover's distance as a metric for image retrieval." International journal of computer vision 40.2 (2000): 99-121. [pdf](http://link.springer.com/article/10.1023/A:1026543900054)
 
