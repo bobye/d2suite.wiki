@@ -70,6 +70,8 @@ Wan, Xiaojun. "A novel document similarity measure based on earth mover’s dist
 
 ### Computer Graphics and Imaging Science
 
+Solomon, Justin, et al. "Convolutional Wasserstein Distances: Efficient Optimal Transportation on Geometric Domains." ACM Transactions on Graphics (Proc. SIGGRAPH 2015), to appear (2015). [pdf](http://www.iip.ist.i.kyoto-u.ac.jp/member/cuturi/Papers/convolutional_w2.compressed_SIGGRAPH.pdf)
+
 Rabin, Julien, et al. "Wasserstein barycenter and its application to texture mixing." Scale Space and Variational Methods in Computer Vision. Springer Berlin Heidelberg, 2012. 435-446. [pdf](http://link.springer.com/chapter/10.1007/978-3-642-24785-9_37)
 
 de Goes, Fernando, et al. "Blue noise through optimal transport." ACM Transactions on Graphics (TOG) 31.6 (2012): 171. [pdf](http://dl.acm.org/citation.cfm?id=2366190)
