@@ -3,6 +3,11 @@ and its applications in computer science and statistics. It has been focused on 
 state-of-the-art literature since 2010. We are trying to gather literature
 work from different communities and hopefully reach consensus accordingly. 
 
+## Pre-prints
+Carlier, Guillaume, Adam Oberman, and Edouard Oudet. "Numerical methods for matching for teams and Wasserstein barycenters." arXiv preprint arXiv:1411.3602 (2014). [pdf](http://arxiv.org/pdf/1411.3602.pdf)
+
+Frogner, Charlie, et al. "Learning with a Wasserstein Loss." arXiv preprint arXiv:1506.05439 (2015). [pdf](http://arxiv.org/abs/1506.05439)
+
 ## Basic Theories and Computational Method
 
 ### Theory
@@ -33,7 +38,6 @@ Ling, Haibin, and Kazunori Okada. "An efficient earth mover's distance algorithm
 
 Benamou, Jean-David, et al. "Iterative bregman projections for regularized transportation problems." SIAM Journal on Scientific Computing 37.2 (2015): A1111-A1138. [pdf](http://epubs.siam.org/doi/abs/10.1137/141000439)
 
-Carlier, Guillaume, Adam Oberman, and Edouard Oudet. "Numerical methods for matching for teams and Wasserstein barycenters." arXiv preprint arXiv:1411.3602 (2014). [pdf](http://arxiv.org/pdf/1411.3602.pdf)
 
 Cuturi, Marco, and Arnaud Doucet. "Fast Computation of Wasserstein Barycenters." Proceedings of the 31st International Conference on Machine Learning (ICML-14). 2014. [pdf](http://jmlr.org/proceedings/papers/v32/cuturi14.pdf)
 
@@ -72,7 +76,7 @@ Bonneel, Nicolas, et al. "Displacement interpolation using lagrangian mass trans
 
 ## Others
 
-Frogner, Charlie, et al. "Learning with a Wasserstein Loss." arXiv preprint arXiv:1506.05439 (2015). [pdf](http://arxiv.org/abs/1506.05439)
+
 
 Srivastava, Sanvesh, et al. "WASP: Scalable Bayes via barycenters of subset posteriors." Proceedings of the Eighteenth International Conference on Artificial Intelligence and Statistics. 2015. [pdf](https://stat.duke.edu/sites/default/files/papers/2014-05.pdf)
 
