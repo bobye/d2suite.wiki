@@ -58,7 +58,7 @@ Agueh, Martial, and Guillaume Carlier. "Barycenters in the Wasserstein space." S
 
 ### Computer Vision
 
-*Due to the large body of literature on the application of Earth Mover's Distance, we are not able to cover all of them*
+*Due to the large body of literature on the computer vision application of Earth Mover's Distance, we are not able to cover all of them*
 
 Li, Jia, and James Z. Wang. "Real-time computerized annotation of pictures." Pattern Analysis and Machine Intelligence, IEEE Transactions on 30.6 (2008): 985-1002. [pdf](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4420087)
 
