@@ -14,6 +14,8 @@ Villani, Cédric. Optimal transport: old and new. Vol. 338. Springer Science & B
 
 **Combinatorial Method**
 
+Tang, Yu, et al. "Earth mover's distance based similarity search at scale." Proceedings of the VLDB Endowment 7.4 (2013): 313-324. [pdf](http://dl.acm.org/citation.cfm?id=2732249)
+
 **Numerical Method**
 
 Cuturi, Marco. "Sinkhorn distances: Lightspeed computation of optimal transport." Advances in Neural Information Processing Systems. 2013. [pdf](http://papers.nips.cc/paper/4927-sinkhorn-distances-lightspeed-computation-of-optimal-transport)
