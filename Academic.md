@@ -64,6 +64,8 @@ Wan, Xiaojun. "A novel document similarity measure based on earth mover’s dist
 
 Rabin, Julien, et al. "Wasserstein barycenter and its application to texture mixing." Scale Space and Variational Methods in Computer Vision. Springer Berlin Heidelberg, 2012. 435-446. [pdf](http://link.springer.com/chapter/10.1007/978-3-642-24785-9_37)
 
+de Goes, Fernando, et al. "Blue noise through optimal transport." ACM Transactions on Graphics (TOG) 31.6 (2012): 171. [pdf](http://dl.acm.org/citation.cfm?id=2366190)
+
 Bonneel, Nicolas, et al. "Displacement interpolation using lagrangian mass transport." ACM Transactions on Graphics (TOG). Vol. 30. No. 6. ACM, 2011. [pdf](http://dl.acm.org/citation.cfm?id=2024192)
 
 ## Others
