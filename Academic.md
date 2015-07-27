@@ -14,6 +14,8 @@ Villani, Cédric. Optimal transport: old and new. Vol. 338. Springer Science & B
 
 Pele, Ofir, and Michael Werman. "Fast and robust earth mover's distances." Computer vision, 2009 IEEE 12th international conference on. IEEE, 2009.
 
+Ling, Haibin, and Kazunori Okada. "An efficient earth mover's distance algorithm for robust histogram comparison." Pattern Analysis and Machine Intelligence, IEEE Transactions on 29.5 (2007): 840-853.
+
 ### Wasserstein Barycenter and Clustering
 
 ## Applications 
