@@ -10,7 +10,7 @@ Cuturi, Marco, Gabriel Peyré, and Antoine Rolet. "A smoothed dual approach for 
 
 Frogner, Charlie, et al. "Learning with a Wasserstein Loss." arXiv preprint arXiv:1506.05439 (2015). [pdf](http://arxiv.org/abs/1506.05439)
 
-## Basic Theories and Computational Method
+## Basic Theory and Computational Method
 
 ### Theory
 
