@@ -16,13 +16,13 @@ Villani, Cédric. Optimal transport: old and new. Vol. 338. Springer Science & B
 
 Tang, Yu, et al. "Earth mover's distance based similarity search at scale." Proceedings of the VLDB Endowment 7.4 (2013): 313-324. [pdf](http://dl.acm.org/citation.cfm?id=2732249)
 
+Pele, Ofir, and Michael Werman. "Fast and robust earth mover's distances." Computer vision, 2009 IEEE 12th international conference on. IEEE, 2009. [pdf](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5459199)
+
 **Numerical Method**
 
 Solomon, Justin, et al. "Earth mover's distances on discrete surfaces." ACM Transactions on Graphics (TOG) 33.4 (2014): 67. [pdf](http://dl.acm.org/citation.cfm?id=2601175)
 
 Cuturi, Marco. "Sinkhorn distances: Lightspeed computation of optimal transport." Advances in Neural Information Processing Systems. 2013. [pdf](http://papers.nips.cc/paper/4927-sinkhorn-distances-lightspeed-computation-of-optimal-transport)
-
-Pele, Ofir, and Michael Werman. "Fast and robust earth mover's distances." Computer vision, 2009 IEEE 12th international conference on. IEEE, 2009. [pdf](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5459199)
 
 Ling, Haibin, and Kazunori Okada. "An efficient earth mover's distance algorithm for robust histogram comparison." Pattern Analysis and Machine Intelligence, IEEE Transactions on 29.5 (2007): 840-853. [pdf](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4135678)
 
