@@ -40,6 +40,8 @@ Frogner, Charlie, et al. "Learning with a Wasserstein Loss." arXiv preprint arXi
 
 Cuturi, Marco, and David Avis. "Ground metric learning." The Journal of Machine Learning Research 15.1 (2014): 533-564. [pdf](http://dl.acm.org/citation.cfm?id=2627452)
 
+Zhou, Ding, Jia Li, and Hongyuan Zha. "A new mallows distance based metric for comparing clusterings." Proceedings of the 22nd international conference on Machine learning. ACM, 2005. [pdf](http://dl.acm.org/citation.cfm?id=1102481)
+
 ## Applications 
 
 
