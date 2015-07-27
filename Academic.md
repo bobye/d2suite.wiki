@@ -30,8 +30,6 @@ Ling, Haibin, and Kazunori Okada. "An efficient earth mover's distance algorithm
 
 Benamou, Jean-David, et al. "Iterative bregman projections for regularized transportation problems." SIAM Journal on Scientific Computing 37.2 (2015): A1111-A1138. [pdf](http://epubs.siam.org/doi/abs/10.1137/141000439)
 
-ZHANG, YU, JAMES Z. WANG, and JIA LI. "Parallel Massive Clustering of Discrete Distributions." (2015). [pdf](http://infolab.stanford.edu/~wangz/project/imsearch/ALIP/ACMTOMM15/zhang.pdf)
-
 Cuturi, Marco, and Arnaud Doucet. "Fast Computation of Wasserstein Barycenters." Proceedings of the 31st International Conference on Machine Learning (ICML-14). 2014. [pdf](http://jmlr.org/proceedings/papers/v32/cuturi14.pdf)
 
 Agueh, Martial, and Guillaume Carlier. "Barycenters in the Wasserstein space." SIAM Journal on Mathematical Analysis 43.2 (2011): 904-924. [pdf](http://epubs.siam.org/doi/abs/10.1137/100805741)
