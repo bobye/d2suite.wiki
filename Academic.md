@@ -68,6 +68,9 @@ Rabin, Julien, et al. "Wasserstein barycenter and its application to texture mix
 
 Frogner, Charlie, et al. "Learning with a Wasserstein Loss." arXiv preprint arXiv:1506.05439 (2015). [pdf](http://arxiv.org/abs/1506.05439)
 
+Srivastava, Sanvesh, et al. "WASP: Scalable Bayes via barycenters of subset posteriors." Proceedings of the Eighteenth International Conference on Artificial Intelligence and Statistics. 2015. [pdf](https://stat.duke.edu/sites/default/files/papers/2014-05.pdf)
+
+
 Cuturi, Marco, and David Avis. "Ground metric learning." The Journal of Machine Learning Research 15.1 (2014): 533-564. [pdf](http://dl.acm.org/citation.cfm?id=2627452)
 
 Zhou, Ding, Jia Li, and Hongyuan Zha. "A new mallows distance based metric for comparing clusterings." Proceedings of the 22nd international conference on Machine learning. ACM, 2005. [pdf](http://dl.acm.org/citation.cfm?id=1102481)
