@@ -40,3 +40,5 @@ Rubner, Yossi, Carlo Tomasi, and Leonidas J. Guibas. "The earth mover's distance
 ### Natural Language Processing
 
 Matt J. Kusner, Yu Sun, Nicholas I. Kolkin , Kilian Q. Weinberger. "From Word Embeddings to Document Distances" International Conference on Machine Learning (ICML), 2015 Lille, France. [pdf](http://www.cs.cornell.edu/~kilian/papers/wmd_metric.pdf)
+
+Wan, Xiaojun. "A novel document similarity measure based on earth mover’s distance." Information Sciences 177.18 (2007): 3718-3730. [pdf](http://www.sciencedirect.com/science/article/pii/S0020025507001363)
