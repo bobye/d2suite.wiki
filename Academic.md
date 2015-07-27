@@ -45,7 +45,7 @@ Cuturi, Marco, and David Avis. "Ground metric learning." The Journal of Machine 
 
 ### Computer Vision
 
-*Due to the large body of literature on Earth Mover's Distance, we are not able to cover all of them*
+*Due to the large body of literature on the application of Earth Mover's Distance, we are not able to cover all of them*
 
 Rubner, Yossi, Carlo Tomasi, and Leonidas J. Guibas. "The earth mover's distance as a metric for image retrieval." International journal of computer vision 40.2 (2000): 99-121. [pdf](http://link.springer.com/article/10.1023/A:1026543900054)
 
