@@ -70,6 +70,8 @@ Wan, Xiaojun. "A novel document similarity measure based on earth mover’s dist
 
 ### Computer Graphics and Imaging Science
 
+Gramfort, Alexandre, Gabriel Peyré, and Marco Cuturi. "Fast Optimal Transport Averaging of Neuroimaging Data." Information Processing in Medical Imaging (IPMI). Springer, 2015. [pdf](https://hal.archives-ouvertes.fr/hal-01135198/)
+
 Solomon, Justin, et al. "Convolutional Wasserstein Distances: Efficient Optimal Transportation on Geometric Domains." ACM Transactions on Graphics (Proc. SIGGRAPH 2015), to appear (2015). [pdf](http://www.iip.ist.i.kyoto-u.ac.jp/member/cuturi/Papers/convolutional_w2.compressed_SIGGRAPH.pdf)
 
 Rabin, Julien, et al. "Wasserstein barycenter and its application to texture mixing." Scale Space and Variational Methods in Computer Vision. Springer Berlin Heidelberg, 2012. 435-446. [pdf](http://link.springer.com/chapter/10.1007/978-3-642-24785-9_37)
