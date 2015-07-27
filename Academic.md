@@ -6,6 +6,8 @@ work from different communities and hopefully reach consensus accordingly.
 ## Pre-prints
 Carlier, Guillaume, Adam Oberman, and Edouard Oudet. "Numerical methods for matching for teams and Wasserstein barycenters." arXiv preprint arXiv:1411.3602 (2014). [pdf](http://arxiv.org/pdf/1411.3602.pdf)
 
+Cuturi, Marco, Gabriel Peyré, and Antoine Rolet. "A smoothed dual approach for variational wasserstein problems." arXiv preprint arXiv:1503.02533 (2015). [pdf](http://arxiv.org/pdf/1503.02533.pdf)
+
 Frogner, Charlie, et al. "Learning with a Wasserstein Loss." arXiv preprint arXiv:1506.05439 (2015). [pdf](http://arxiv.org/abs/1506.05439)
 
 ## Basic Theories and Computational Method
