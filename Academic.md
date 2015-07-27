@@ -12,6 +12,8 @@ Villani, Cédric. Optimal transport: old and new. Vol. 338. Springer Science & B
 
 ### Fast Computation and Nearest Neighbor Search
 
+Pele, Ofir, and Michael Werman. "Fast and robust earth mover's distances." Computer vision, 2009 IEEE 12th international conference on. IEEE, 2009.
+
 ### Wasserstein Barycenter and Clustering
 
 ## Applications 
