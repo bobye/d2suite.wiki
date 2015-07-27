@@ -18,6 +18,8 @@ Villani, Cédric. Topics in optimal transportation. No. 58. American Mathematica
 
 Villani, Cédric. Optimal transport: old and new. Vol. 338. Springer Science & Business Media, 2008.
 
+Naor, Assaf, and Gideon Schechtman. "Planar Earthmover is not in L_1." SIAM Journal on Computing 37.3 (2007): 804-826. [pdf](http://epubs.siam.org/doi/pdf/10.1137/05064206X)
+
 ### Fast Computation and Nearest Neighbor Search
 
 **Combinatorial Method**
