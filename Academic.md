@@ -1,6 +1,13 @@
 ## Basic Theories and Computational Method
 
+### Theories
+
+### Fast Computation and Nearest Neighbor Search
+
+### Wasserstein Barycenter and Clustering
+
 ## Applications 
+
 
 ### Computer Vision
 
