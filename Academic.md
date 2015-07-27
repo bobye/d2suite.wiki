@@ -18,6 +18,8 @@ Tang, Yu, et al. "Earth mover's distance based similarity search at scale." Proc
 
 **Numerical Method**
 
+Solomon, Justin, et al. "Earth mover's distances on discrete surfaces." ACM Transactions on Graphics (TOG) 33.4 (2014): 67. [pdf](http://dl.acm.org/citation.cfm?id=2601175)
+
 Cuturi, Marco. "Sinkhorn distances: Lightspeed computation of optimal transport." Advances in Neural Information Processing Systems. 2013. [pdf](http://papers.nips.cc/paper/4927-sinkhorn-distances-lightspeed-computation-of-optimal-transport)
 
 Pele, Ofir, and Michael Werman. "Fast and robust earth mover's distances." Computer vision, 2009 IEEE 12th international conference on. IEEE, 2009. [pdf](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5459199)
@@ -27,6 +29,8 @@ Ling, Haibin, and Kazunori Okada. "An efficient earth mover's distance algorithm
 ### Wasserstein Barycenter and Clustering
 
 Benamou, Jean-David, et al. "Iterative bregman projections for regularized transportation problems." SIAM Journal on Scientific Computing 37.2 (2015): A1111-A1138. [pdf](http://epubs.siam.org/doi/abs/10.1137/141000439)
+
+ZHANG, YU, JAMES Z. WANG, and JIA LI. "Parallel Massive Clustering of Discrete Distributions." (2015). [pdf](http://infolab.stanford.edu/~wangz/project/imsearch/ALIP/ACMTOMM15/zhang.pdf)
 
 Cuturi, Marco, and Arnaud Doucet. "Fast Computation of Wasserstein Barycenters." Proceedings of the 31st International Conference on Machine Learning (ICML-14). 2014. [pdf](http://jmlr.org/proceedings/papers/v32/cuturi14.pdf)
 
