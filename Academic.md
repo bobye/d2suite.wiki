@@ -1,5 +1,6 @@
 This page collects relevant academic resources related to optimal transport 
-and its applications in computer science. 
+and its applications in computer science. It has been focused on more recent
+literature since 2010. 
 
 ## Basic Theories and Computational Method
 
