@@ -18,9 +18,9 @@ Villani, Cédric. Optimal transport: old and new. Vol. 338. Springer Science & B
 
 Cuturi, Marco. "Sinkhorn distances: Lightspeed computation of optimal transport." Advances in Neural Information Processing Systems. 2013. [pdf](http://papers.nips.cc/paper/4927-sinkhorn-distances-lightspeed-computation-of-optimal-transport)
 
-Pele, Ofir, and Michael Werman. "Fast and robust earth mover's distances." Computer vision, 2009 IEEE 12th international conference on. IEEE, 2009.
+Pele, Ofir, and Michael Werman. "Fast and robust earth mover's distances." Computer vision, 2009 IEEE 12th international conference on. IEEE, 2009. [pdf](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5459199)
 
-Ling, Haibin, and Kazunori Okada. "An efficient earth mover's distance algorithm for robust histogram comparison." Pattern Analysis and Machine Intelligence, IEEE Transactions on 29.5 (2007): 840-853.
+Ling, Haibin, and Kazunori Okada. "An efficient earth mover's distance algorithm for robust histogram comparison." Pattern Analysis and Machine Intelligence, IEEE Transactions on 29.5 (2007): 840-853. [pdf](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4135678)
 
 ### Wasserstein Barycenter and Clustering
 
