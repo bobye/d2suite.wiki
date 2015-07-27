@@ -34,13 +34,7 @@ Agueh, Martial, and Guillaume Carlier. "Barycenters in the Wasserstein space." S
 
 
 
-### Others
 
-Frogner, Charlie, et al. "Learning with a Wasserstein Loss." arXiv preprint arXiv:1506.05439 (2015). [pdf](http://arxiv.org/abs/1506.05439)
-
-Cuturi, Marco, and David Avis. "Ground metric learning." The Journal of Machine Learning Research 15.1 (2014): 533-564. [pdf](http://dl.acm.org/citation.cfm?id=2627452)
-
-Zhou, Ding, Jia Li, and Hongyuan Zha. "A new mallows distance based metric for comparing clusterings." Proceedings of the 22nd international conference on Machine learning. ACM, 2005. [pdf](http://dl.acm.org/citation.cfm?id=1102481)
 
 ## Applications 
 
@@ -62,3 +56,11 @@ Wan, Xiaojun. "A novel document similarity measure based on earth mover’s dist
 ### Computer Graphics and Imaging Science
 
 Rabin, Julien, et al. "Wasserstein barycenter and its application to texture mixing." Scale Space and Variational Methods in Computer Vision. Springer Berlin Heidelberg, 2012. 435-446. [pdf](http://link.springer.com/chapter/10.1007/978-3-642-24785-9_37)
+
+### Others
+
+Frogner, Charlie, et al. "Learning with a Wasserstein Loss." arXiv preprint arXiv:1506.05439 (2015). [pdf](http://arxiv.org/abs/1506.05439)
+
+Cuturi, Marco, and David Avis. "Ground metric learning." The Journal of Machine Learning Research 15.1 (2014): 533-564. [pdf](http://dl.acm.org/citation.cfm?id=2627452)
+
+Zhou, Ding, Jia Li, and Hongyuan Zha. "A new mallows distance based metric for comparing clusterings." Proceedings of the 22nd international conference on Machine learning. ACM, 2005. [pdf](http://dl.acm.org/citation.cfm?id=1102481)
