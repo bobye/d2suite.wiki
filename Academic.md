@@ -1,5 +1,7 @@
 ## Basic Theories and Computational Method
 
-## Applications in Computer Vision
+## Applications 
 
-## Applications in Natural Language Processing
+### Computer Vision
+
+### Natural Language Processing
