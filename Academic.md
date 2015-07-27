@@ -31,6 +31,8 @@ Ling, Haibin, and Kazunori Okada. "An efficient earth mover's distance algorithm
 
 Benamou, Jean-David, et al. "Iterative bregman projections for regularized transportation problems." SIAM Journal on Scientific Computing 37.2 (2015): A1111-A1138. [pdf](http://epubs.siam.org/doi/abs/10.1137/141000439)
 
+Carlier, Guillaume, Adam Oberman, and Edouard Oudet. "Numerical methods for matching for teams and Wasserstein barycenters." arXiv preprint arXiv:1411.3602 (2014). [pdf](http://arxiv.org/pdf/1411.3602.pdf)
+
 Cuturi, Marco, and Arnaud Doucet. "Fast Computation of Wasserstein Barycenters." Proceedings of the 31st International Conference on Machine Learning (ICML-14). 2014. [pdf](http://jmlr.org/proceedings/papers/v32/cuturi14.pdf)
 
 Agueh, Martial, and Guillaume Carlier. "Barycenters in the Wasserstein space." SIAM Journal on Mathematical Analysis 43.2 (2011): 904-924. [pdf](http://epubs.siam.org/doi/abs/10.1137/100805741)
