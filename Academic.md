@@ -21,6 +21,8 @@ Pele, Ofir, and Michael Werman. "Fast and robust earth mover's distances." Compu
 
 **Numerical Method**
 
+Wang, Huahua, and Arindam Banerjee. "Bregman alternating direction method of multipliers." Advances in Neural Information Processing Systems. 2014. [pdf](http://papers.nips.cc/paper/5612-making-pairwise-binary-graphical-models-attractive)
+
 Solomon, Justin, et al. "Earth mover's distances on discrete surfaces." ACM Transactions on Graphics (TOG) 33.4 (2014): 67. [pdf](http://dl.acm.org/citation.cfm?id=2601175)
 
 Cuturi, Marco. "Sinkhorn distances: Lightspeed computation of optimal transport." Advances in Neural Information Processing Systems. 2013. [pdf](http://papers.nips.cc/paper/4927-sinkhorn-distances-lightspeed-computation-of-optimal-transport)
