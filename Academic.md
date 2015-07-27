@@ -1,6 +1,10 @@
 ## Basic Theories and Computational Method
 
-### Theories
+### Theory
+
+Villani, Cédric. Topics in optimal transportation. No. 58. American Mathematical Soc., 2003.
+
+Villani, Cédric. Optimal transport: old and new. Vol. 338. Springer Science & Business Media, 2008.
 
 ### Fast Computation and Nearest Neighbor Search
 
