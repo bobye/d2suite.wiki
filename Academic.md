@@ -30,6 +30,8 @@ Tang, Yu, et al. "Earth mover's distance based similarity search at scale." Proc
 
 Pele, Ofir, and Michael Werman. "Fast and robust earth mover's distances." Computer vision, 2009 IEEE 12th international conference on. IEEE, 2009. [pdf](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5459199)
 
+Rubner, Yossi, Carlo Tomasi, and Leonidas J. Guibas. "A metric for distributions with applications to image databases." Computer Vision, 1998. Sixth International Conference on. IEEE, 1998. [project page](http://robotics.stanford.edu/~rubner/emd/default.htm)
+
 **Numerical Method**
 
 Wang, Huahua, and Arindam Banerjee. "Bregman alternating direction method of multipliers." Advances in Neural Information Processing Systems. 2014. [pdf](http://papers.nips.cc/paper/5612-making-pairwise-binary-graphical-models-attractive)
