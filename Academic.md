@@ -18,7 +18,7 @@ Villani, Cédric. Topics in optimal transportation. No. 58. American Mathematica
 
 Villani, Cédric. Optimal transport: old and new. Vol. 338. Springer Science & Business Media, 2008.
 
-McCann, Robert J. "A convexity principle for interacting gases." Advances in mathematics 128.1 (1997): 153-179.
+McCann, Robert J. "A convexity principle for interacting gases." Advances in mathematics 128.1 (1997): 153-179. [pdf](http://www.sciencedirect.com/science/article/pii/S0001870897916340)
 
 Andoni, Alexandr, et al. "Efficient sketches for earth-mover distance, with applications." 2009 50th Annual IEEE Symposium on Foundations of Computer Science. IEEE, 2009. [pdf](http://www.computer.org/csdl/proceedings/focs/2009/3850/00/3850a324-abs.html)
 
