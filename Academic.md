@@ -20,6 +20,10 @@ Villani, Cédric. Optimal transport: old and new. Vol. 338. Springer Science & B
 
 McCann, Robert J. "A convexity principle for interacting gases." Advances in mathematics 128.1 (1997): 153-179. [pdf](http://www.sciencedirect.com/science/article/pii/S0001870897916340)
 
+Nguyen, XuanLong. "Convergence of latent mixing measures in finite and infinite mixture models." The Annals of Statistics 41.1 (2013): 370-400. [pdf](http://projecteuclid.org/euclid.aos/1364302747)
+
+Canas, Guillermo, and Lorenzo Rosasco. "Learning probability measures with respect to optimal transport metrics." Advances in Neural Information Processing Systems. 2012. [pdf](http://papers.nips.cc/paper/4651-learning-probability-measures-with-respect-to-optimal-transport-metrics)
+
 Andoni, Alexandr, et al. "Efficient sketches for earth-mover distance, with applications." 2009 50th Annual IEEE Symposium on Foundations of Computer Science. IEEE, 2009. [pdf](http://www.computer.org/csdl/proceedings/focs/2009/3850/00/3850a324-abs.html)
 
 Naor, Assaf, and Gideon Schechtman. "Planar Earthmover is not in L_1." SIAM Journal on Computing 37.3 (2007): 804-826. [pdf](http://epubs.siam.org/doi/pdf/10.1137/05064206X)
