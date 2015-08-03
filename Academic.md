@@ -6,6 +6,8 @@ work from different communities and hopefully reach consensus accordingly.
 ## Preprints
 Montavon, Grégoire, Klaus-Robert Müller, and Marco Cuturi. "Wasserstein Training of Boltzmann Machines." arXiv preprint arXiv:1507.01972 (2015). [pdf](http://arxiv.org/abs/1507.01972)
 
+Seguy, Vivien, and Marco Cuturi. "An Algorithmic Approach to Compute Principal Geodesics in the Wasserstein Space." arXiv preprint arXiv:1506.07944 (2015). [pdf](http://arxiv.org/abs/1506.07944)
+
 Carlier, Guillaume, Adam Oberman, and Edouard Oudet. "Numerical methods for matching for teams and Wasserstein barycenters." arXiv preprint arXiv:1411.3602 (2014). [pdf](http://arxiv.org/pdf/1411.3602.pdf)
 
 Cuturi, Marco, Gabriel Peyré, and Antoine Rolet. "A smoothed dual approach for variational wasserstein problems." arXiv preprint arXiv:1503.02533 (2015). [pdf](http://arxiv.org/pdf/1503.02533.pdf)
