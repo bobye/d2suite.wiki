@@ -61,6 +61,8 @@ Cuturi, Marco, and Arnaud Doucet. "Fast Computation of Wasserstein Barycenters."
 
 Agueh, Martial, and Guillaume Carlier. "Barycenters in the Wasserstein space." SIAM Journal on Mathematical Analysis 43.2 (2011): 904-924. [pdf](http://epubs.siam.org/doi/abs/10.1137/100805741)
 
+Galichon, Alfred, and Bernard Salanié. "Matching with trade-offs: Revealed preferences over competing characteristics." (2010). [pdf](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.407.9152&rep=rep1&type=pdf)
+
 
 
 
