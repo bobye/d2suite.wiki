@@ -6,13 +6,9 @@ work from different communities and hopefully reach consensus accordingly.
 ## Preprints
 Montavon, Grégoire, Klaus-Robert Müller, and Marco Cuturi. "Wasserstein Training of Boltzmann Machines." arXiv preprint arXiv:1507.01972 (2015). [pdf](http://arxiv.org/abs/1507.01972)
 
-Seguy, Vivien, and Marco Cuturi. "An Algorithmic Approach to Compute Principal Geodesics in the Wasserstein Space." arXiv preprint arXiv:1506.07944 (2015). [pdf](http://arxiv.org/abs/1506.07944)
-
 Carlier, Guillaume, Adam Oberman, and Edouard Oudet. "Numerical methods for matching for teams and Wasserstein barycenters." arXiv preprint arXiv:1411.3602 (2014). [pdf](http://arxiv.org/pdf/1411.3602.pdf)
 
 Cuturi, Marco, Gabriel Peyré, and Antoine Rolet. "A smoothed dual approach for variational wasserstein problems." arXiv preprint arXiv:1503.02533 (2015). [pdf](http://arxiv.org/pdf/1503.02533.pdf)
-
-Frogner, Charlie, et al. "Learning with a Wasserstein Loss." arXiv preprint arXiv:1506.05439 (2015). [pdf](http://arxiv.org/abs/1506.05439)
 
 ## Basic Theory and Computational Method
 
@@ -100,7 +96,9 @@ Bonneel, Nicolas, et al. "Displacement interpolation using lagrangian mass trans
 
 ## Others
 
+Seguy, Vivien, and Marco Cuturi. "An Algorithmic Approach to Compute Principal Geodesics in the Wasserstein Space." NIPS (2015). [pdf](http://arxiv.org/abs/1506.07944)
 
+Frogner, Charlie, et al. "Learning with a Wasserstein Loss." NIPS (2015). [pdf](http://arxiv.org/abs/1506.05439)
 
 Srivastava, Sanvesh, et al. "WASP: Scalable Bayes via barycenters of subset posteriors." Proceedings of the Eighteenth International Conference on Artificial Intelligence and Statistics. 2015. [pdf](https://stat.duke.edu/sites/default/files/papers/2014-05.pdf)
 
