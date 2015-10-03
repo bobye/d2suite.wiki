@@ -10,6 +10,8 @@ Ramdas, Aaditya, Nicolas Garcia, and Marco Cuturi. "On Wasserstein Two Sample Te
 
 Anderes, Ethan, Steffen Borgwardt, and Jacob Miller. "Discrete Wasserstein Barycenters: Optimal Transport for Discrete Data." arXiv preprint arXiv:1507.07218 (2015). [pdf](http://arxiv.org/abs/1507.07218)
 
+Rippl, Thomas, Axel Munk, and Anja Sturm. "Limit laws of the empirical Wasserstein distance: Gaussian distributions." arXiv preprint arXiv:1507.04090 (2015). [pdf](http://arxiv.org/abs/1507.04090)
+
 Montavon, Grégoire, Klaus-Robert Müller, and Marco Cuturi. "Wasserstein Training of Boltzmann Machines." arXiv preprint arXiv:1507.01972 (2015). [pdf](http://arxiv.org/abs/1507.01972)
 
 Carlier, Guillaume, Adam Oberman, and Edouard Oudet. "Numerical methods for matching for teams and Wasserstein barycenters." arXiv preprint arXiv:1411.3602 (2014). [pdf](http://arxiv.org/pdf/1411.3602.pdf)
