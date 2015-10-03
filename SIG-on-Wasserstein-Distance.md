@@ -4,7 +4,9 @@ state-of-the-art literature since 2010. We are trying to gather literature
 work from different communities and hopefully reach consensus accordingly. 
 
 ## Preprints
-Ye, Jianbo, Panruo Wu, James Z. Wang and Jia Li. "Accelerated Discrete Distribution Clustering under Wasserstein Distance." arXiv:1510.00012 (2015). [pdf](http://arxiv.org/abs/1510.00012)
+Ye, Jianbo, Panruo Wu, James Z. Wang and Jia Li. "Accelerated Discrete Distribution Clustering under Wasserstein Distance." arXiv preprint arXiv:1510.00012 (2015). [pdf](http://arxiv.org/abs/1510.00012)
+
+Ramdas, Aaditya, Nicolas Garcia, and Marco Cuturi. "On Wasserstein Two Sample Testing and Related Families of Nonparametric Tests." arXiv preprint arXiv:1509.02237 (2015). [pdf](http://arxiv.org/abs/1509.02237)
 
 Montavon, Grégoire, Klaus-Robert Müller, and Marco Cuturi. "Wasserstein Training of Boltzmann Machines." arXiv preprint arXiv:1507.01972 (2015). [pdf](http://arxiv.org/abs/1507.01972)
 
