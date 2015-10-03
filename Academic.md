@@ -98,6 +98,8 @@ Bonneel, Nicolas, et al. "Displacement interpolation using lagrangian mass trans
 
 ## Others
 
+Shafieezadeh Abadeh, Soroosh, Peyman Mohajerin Esfahani, and Daniel Kuhn. "Distributionally Robust Logistic Regression." NIPS (2015) [pdf](http://arxiv.org/abs/1509.09259)
+
 Seguy, Vivien, and Marco Cuturi. "An Algorithmic Approach to Compute Principal Geodesics in the Wasserstein Space." NIPS (2015). [pdf](http://arxiv.org/abs/1506.07944)
 
 Frogner, Charlie, et al. "Learning with a Wasserstein Loss." NIPS (2015). [pdf](http://arxiv.org/abs/1506.05439)
