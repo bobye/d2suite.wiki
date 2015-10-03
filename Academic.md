@@ -96,7 +96,7 @@ de Goes, Fernando, et al. "Blue noise through optimal transport." ACM Transactio
 
 Bonneel, Nicolas, et al. "Displacement interpolation using lagrangian mass transport." ACM Transactions on Graphics (TOG). Vol. 30. No. 6. ACM, 2011. [pdf](http://dl.acm.org/citation.cfm?id=2024192)
 
-## Others
+## Machine Learning
 
 Shafieezadeh Abadeh, Soroosh, Peyman Mohajerin Esfahani, and Daniel Kuhn. "Distributionally Robust Logistic Regression." NIPS (2015) [pdf](http://arxiv.org/abs/1509.09259)
 
