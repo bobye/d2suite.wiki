@@ -3,6 +3,8 @@ and its applications in computer science and statistics. It has been focused on 
 state-of-the-art literature since 2010. We are trying to gather literature
 work from different communities and hopefully reach consensus accordingly. 
 
+This page was originally created by Jianbo Ye. Please feel free to add new papers.
+
 ## Preprints
 Ye, Jianbo, Panruo Wu, James Z. Wang and Jia Li. "Accelerated Discrete Distribution Clustering under Wasserstein Distance." arXiv preprint arXiv:1510.00012 (2015). [pdf](http://arxiv.org/abs/1510.00012)
 
