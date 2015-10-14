@@ -58,7 +58,15 @@ Cuturi, Marco. "Sinkhorn distances: Lightspeed computation of optimal transport.
 
 Ling, Haibin, and Kazunori Okada. "An efficient earth mover's distance algorithm for robust histogram comparison." Pattern Analysis and Machine Intelligence, IEEE Transactions on 29.5 (2007): 840-853. [pdf](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4135678)
 
-### Wasserstein Barycenter and Clustering
+### Wasserstein Barycenter, Clustering and PCA
+
+Seguy, Vivien, and Marco Cuturi. "An Algorithmic Approach to Compute Principal Geodesics in the Wasserstein Space." NIPS (2015). [pdf](http://arxiv.org/abs/1506.07944)
+
+Bigot, Jérémie, et al. "Geodesic PCA in the Wasserstein space." arXiv preprint arXiv:1307.7721 (2013).
+
+Boissard, Emmanuel, Thibaut Le Gouic, and Jean-Michel Loubes. "Distribution’s template estimate with Wasserstein metrics." Bernoulli 21.2 (2015): 740-759.
+
+Wang, Wei, et al. "A linear optimal transportation framework for quantifying and visualizing variations in sets of images." International journal of computer vision 101.2 (2013): 254-269.
 
 Benamou, Jean-David, et al. "Iterative bregman projections for regularized transportation problems." SIAM Journal on Scientific Computing 37.2 (2015): A1111-A1138. [pdf](http://epubs.siam.org/doi/abs/10.1137/141000439)
 
@@ -107,8 +115,6 @@ Bonneel, Nicolas, et al. "Displacement interpolation using lagrangian mass trans
 ## Machine Learning
 
 Shafieezadeh Abadeh, Soroosh, Peyman Mohajerin Esfahani, and Daniel Kuhn. "Distributionally Robust Logistic Regression." NIPS (2015) [pdf](http://arxiv.org/abs/1509.09259)
-
-Seguy, Vivien, and Marco Cuturi. "An Algorithmic Approach to Compute Principal Geodesics in the Wasserstein Space." NIPS (2015). [pdf](http://arxiv.org/abs/1506.07944)
 
 Frogner, Charlie, et al. "Learning with a Wasserstein Loss." NIPS (2015). [pdf](http://arxiv.org/abs/1506.05439)
 
