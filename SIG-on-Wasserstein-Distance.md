@@ -8,6 +8,8 @@ This page was originally created by Jianbo Ye. Please feel free to add new paper
 ## Preprints
 Ye, Jianbo, Panruo Wu, James Z. Wang and Jia Li. "Accelerated Discrete Distribution Clustering under Wasserstein Distance." arXiv preprint arXiv:1510.00012 (2015). [pdf](http://arxiv.org/abs/1510.00012)
 
+Chizat, Lenaic, et al. "Unbalanced optimal transport: geometry and Kantorovich formulation." arXiv preprint arXiv:1508.05216 (2015). [pdf](http://arxiv.org/abs/1508.05216)
+
 Ramdas, Aaditya, Nicolas Garcia, and Marco Cuturi. "On Wasserstein Two Sample Testing and Related Families of Nonparametric Tests." arXiv preprint arXiv:1509.02237 (2015). [pdf](http://arxiv.org/abs/1509.02237)
 
 Anderes, Ethan, Steffen Borgwardt, and Jacob Miller. "Discrete Wasserstein Barycenters: Optimal Transport for Discrete Data." arXiv preprint arXiv:1507.07218 (2015). [pdf](http://arxiv.org/abs/1507.07218)
