@@ -1,4 +1,4 @@
-This page collects relevant academic resources related to **optimal transport**
+This page collects relevant academic resources related to computational **optimal transport**
 and its applications in computer science and statistics. It has been focused on more recent
 state-of-the-art literature since 2010. We are trying to gather literature
 work from different communities and hopefully reach consensus accordingly. 
