@@ -12,6 +12,8 @@ Chizat, Lenaic, et al. "Unbalanced optimal transport: geometry and Kantorovich f
 
 Chizat, Lenaic, et al. "An Interpolating Distance between Optimal Transport and Fischer-Rao." arXiv preprint arXiv:1506.06430 (2015). [pdf](http://arxiv.org/abs/1506.06430)
 
+Kondratyev, Stanislav, Léonard Monsaingeon, and Dmitry Vorotnikov. "A new optimal transport distance on the space of finite Radon measures." arXiv preprint arXiv:1505.07746 (2015). [pdf](http://arxiv.org/abs/1505.07746)
+
 Ramdas, Aaditya, Nicolas Garcia, and Marco Cuturi. "On Wasserstein Two Sample Testing and Related Families of Nonparametric Tests." arXiv preprint arXiv:1509.02237 (2015). [pdf](http://arxiv.org/abs/1509.02237)
 
 Anderes, Ethan, Steffen Borgwardt, and Jacob Miller. "Discrete Wasserstein Barycenters: Optimal Transport for Discrete Data." arXiv preprint arXiv:1507.07218 (2015). [pdf](http://arxiv.org/abs/1507.07218)
