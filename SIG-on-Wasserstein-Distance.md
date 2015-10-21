@@ -10,6 +10,8 @@ Ye, Jianbo, Panruo Wu, James Z. Wang and Jia Li. "Accelerated Discrete Distribut
 
 Chizat, Lenaic, et al. "Unbalanced optimal transport: geometry and Kantorovich formulation." arXiv preprint arXiv:1508.05216 (2015). [pdf](http://arxiv.org/abs/1508.05216)
 
+Chizat, Lenaic, et al. "An Interpolating Distance between Optimal Transport and Fischer-Rao." arXiv preprint arXiv:1506.06430 (2015). [pdf](http://arxiv.org/abs/1506.06430)
+
 Ramdas, Aaditya, Nicolas Garcia, and Marco Cuturi. "On Wasserstein Two Sample Testing and Related Families of Nonparametric Tests." arXiv preprint arXiv:1509.02237 (2015). [pdf](http://arxiv.org/abs/1509.02237)
 
 Anderes, Ethan, Steffen Borgwardt, and Jacob Miller. "Discrete Wasserstein Barycenters: Optimal Transport for Discrete Data." arXiv preprint arXiv:1507.07218 (2015). [pdf](http://arxiv.org/abs/1507.07218)
