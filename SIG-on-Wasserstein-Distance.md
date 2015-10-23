@@ -26,6 +26,8 @@ Carlier, Guillaume, Adam Oberman, and Edouard Oudet. "Numerical methods for matc
 
 Cuturi, Marco, Gabriel Peyré, and Antoine Rolet. "A smoothed dual approach for variational wasserstein problems." arXiv preprint arXiv:1503.02533 (2015). [pdf](http://arxiv.org/pdf/1503.02533.pdf)
 
+Gu, Xianfeng, et al. "Variational principles for Minkowski type problems, discrete optimal transport, and discrete Monge-Ampere equations." arXiv preprint arXiv:1302.5472 (2013). [pdf](http://arxiv.org/pdf/1302.5472)
+
 ## Basic Theory and Computational Method
 
 ### Theory
