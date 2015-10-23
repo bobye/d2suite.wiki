@@ -34,6 +34,10 @@ Villani, Cédric. Topics in optimal transportation. No. 58. American Mathematica
 
 Villani, Cédric. Optimal transport: old and new. Vol. 338. Springer Science & Business Media, 2008.
 
+Brenier, Yann. "Polar factorization and monotone rearrangement of vector‐valued functions." Communications on pure and applied mathematics 44.4 (1991): 375-417. [pdf](http://www.math.toronto.edu/~mccann/assignments/477/Brenier91.pdf)
+
+Benamou, Jean-David, and Yann Brenier. "A computational fluid mechanics solution to the Monge-Kantorovich mass transfer problem." Numerische Mathematik 84.3 (2000): 375-393. [pdf](http://www.springerlink.com/index/40PGJBKDC9V0UH94.pdf)
+
 McCann, Robert J. "A convexity principle for interacting gases." Advances in mathematics 128.1 (1997): 153-179. [pdf](http://www.sciencedirect.com/science/article/pii/S0001870897916340)
 
 Nguyen, XuanLong. "Convergence of latent mixing measures in finite and infinite mixture models." The Annals of Statistics 41.1 (2013): 370-400. [pdf](http://projecteuclid.org/euclid.aos/1364302747)
