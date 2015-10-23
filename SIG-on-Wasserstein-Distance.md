@@ -120,6 +120,8 @@ de Goes, Fernando, et al. "Blue noise through optimal transport." ACM Transactio
 
 Bonneel, Nicolas, et al. "Displacement interpolation using lagrangian mass transport." ACM Transactions on Graphics (TOG). Vol. 30. No. 6. ACM, 2011. [pdf](http://dl.acm.org/citation.cfm?id=2024192)
 
+Dominitz, Ayelet, and Allen Tannenbaum. "Texture mapping via optimal mass transport." Visualization and Computer Graphics, IEEE Transactions on 16.3 (2010): 419-433. [pdf](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5072214)
+
 ur Rehman, Tauseef, et al. "3D nonrigid registration via optimal mass transport on the GPU." Medical image analysis 13.6 (2009): 931-940. [pdf](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2811327/)
 
 ## Machine Learning
