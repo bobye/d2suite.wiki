@@ -108,6 +108,8 @@ Wan, Xiaojun. "A novel document similarity measure based on earth mover’s dist
 
 ### Computer Graphics and Imaging Science
 
+Zhengyu Su, Yalin Wang, Rui Shi, Wei Zeng, Jian Sun, Feng Luo, Xianfeng Gu, "Optimal Mass Transport for Shape Matching and Comparison." IEEE Trans. Pattern Anal. Mach. Intell. 37(11): 2246-2259 (2015) [pdf](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=7053911)
+
 Gramfort, Alexandre, Gabriel Peyré, and Marco Cuturi. "Fast Optimal Transport Averaging of Neuroimaging Data." Information Processing in Medical Imaging (IPMI). Springer, 2015. [pdf](https://hal.archives-ouvertes.fr/hal-01135198/)
 
 Solomon, Justin, et al. "Convolutional Wasserstein Distances: Efficient Optimal Transportation on Geometric Domains." ACM Transactions on Graphics (Proc. SIGGRAPH 2015), to appear (2015). [pdf](http://www.iip.ist.i.kyoto-u.ac.jp/member/cuturi/Papers/convolutional_w2.compressed_SIGGRAPH.pdf)
