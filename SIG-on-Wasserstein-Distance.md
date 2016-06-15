@@ -134,6 +134,9 @@ ur Rehman, Tauseef, et al. "3D nonrigid registration via optimal mass transport 
 
 ## Machine Learning
 
+Peyré, Gabriel, Marco Cuturi, and Justin Solomon. "Gromov-Wasserstein Averaging of Kernel and Distance Matrices." ICML 2016. 2016. [pdf](http://jmlr.org/proceedings/papers/v48/peyre16.pdf)
+
+
 Shafieezadeh Abadeh, Soroosh, Peyman Mohajerin Esfahani, and Daniel Kuhn. "Distributionally Robust Logistic Regression." NIPS (2015) [pdf](http://arxiv.org/abs/1509.09259)
 
 Frogner, Charlie, et al. "Learning with a Wasserstein Loss." NIPS (2015). [pdf](http://arxiv.org/abs/1506.05439)
