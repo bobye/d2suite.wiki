@@ -26,8 +26,6 @@ Montavon, Grégoire, Klaus-Robert Müller, and Marco Cuturi. "Wasserstein Traini
 
 Carlier, Guillaume, Adam Oberman, and Edouard Oudet. "Numerical methods for matching for teams and Wasserstein barycenters." arXiv preprint arXiv:1411.3602 (2014). [pdf](http://arxiv.org/pdf/1411.3602.pdf)
 
-Cuturi, Marco, Gabriel Peyré, and Antoine Rolet. "A smoothed dual approach for variational wasserstein problems." arXiv preprint arXiv:1503.02533 (2015). [pdf](http://arxiv.org/pdf/1503.02533.pdf)
-
 Gu, Xianfeng, et al. "Variational principles for Minkowski type problems, discrete optimal transport, and discrete Monge-Ampere equations." arXiv preprint arXiv:1302.5472 (2013). [pdf](http://arxiv.org/pdf/1302.5472)
 
 ## Basic Theory and Computational Method
@@ -117,6 +115,8 @@ Matt J. Kusner, Yu Sun, Nicholas I. Kolkin , Kilian Q. Weinberger. "From Word Em
 Wan, Xiaojun. "A novel document similarity measure based on earth mover’s distance." Information Sciences 177.18 (2007): 3718-3730. [pdf](http://www.sciencedirect.com/science/article/pii/S0020025507001363)
 
 ### Computer Graphics and Imaging Science
+
+Cuturi, Marco, Gabriel Peyré, and Antoine Rolet. "A smoothed dual approach for variational wasserstein problems." SIAM J Imaging Science. [pdf](http://arxiv.org/pdf/1503.02533.pdf)
 
 Zhengyu Su, Yalin Wang, Rui Shi, Wei Zeng, Jian Sun, Feng Luo, Xianfeng Gu, "Optimal Mass Transport for Shape Matching and Comparison." IEEE Trans. Pattern Anal. Mach. Intell. 37(11): 2246-2259 (2015) [pdf](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=7053911)
 
