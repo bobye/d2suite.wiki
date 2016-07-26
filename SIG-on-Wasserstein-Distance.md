@@ -6,7 +6,7 @@ work from different communities and hopefully reach consensus accordingly.
 This page was originally created by Jianbo Ye. Please feel free to add new papers.
 
 ## Preprints
-Kolouri, Soheil, Yang Zou, and Gustavo K. Rohde. "Sliced Wasserstein Kernels for Probability Distributions." arXiv preprint arXiv:1511.03198 (2015). [pdf](http://arxiv.org/abs/1511.03198)
+
 
 Ye, Jianbo, Panruo Wu, James Z. Wang and Jia Li. "Accelerated Discrete Distribution Clustering under Wasserstein Distance." arXiv preprint arXiv:1510.00012 (2015). [pdf](http://arxiv.org/abs/1510.00012)
 
@@ -101,6 +101,8 @@ Galichon, Alfred, and Bernard Salanié. "Matching with trade-offs: Revealed pref
 ### Computer Vision
 
 *Due to the large body of literature on the computer vision application of Earth Mover's Distance, we are not able to cover all of them*
+
+Kolouri, Soheil, Yang Zou, and Gustavo K. Rohde. "Sliced Wasserstein Kernels for Probability Distributions." CVPR 2016. [pdf](http://arxiv.org/abs/1511.03198)
 
 Li, Jia, and James Z. Wang. "Real-time computerized annotation of pictures." Pattern Analysis and Machine Intelligence, IEEE Transactions on 30.6 (2008): 985-1002. [pdf](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4420087)
 
